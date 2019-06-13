@@ -4,7 +4,7 @@ Several versions of this project exists : this wiki contains all DaVinciBot's ve
 Basically, our version of InMoov use the same printed pieces as the original one, but software and hardware are different : our goal is to make InMoov more scalable and distributed.
 
 # How is this project organized ?
-See [General Operation and Concepts](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) section.
+See [General Operation and Concepts](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/General-Operation-and-Concepts) section.
 
 # How can I set it up ?
 See [Hardware Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) and [Software Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) sections.
