@@ -7,7 +7,7 @@ Basically, our version of InMoov use the same printed pieces as the original one
 See [General Operation and Concepts](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/General-Operation-and-Concepts) section.
 
 # How can I set it up ?
-See [Hardware Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) and [Software Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) sections.
+See [Hardware Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Setup-the-Hardware) and [Software Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) sections.
 
 # How can I get more details about specific parts of the project ?
 You can find all the informations on the following links :
