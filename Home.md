@@ -19,4 +19,4 @@ You can find all the informations on the following links :
 * [Facial Recognition](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
 
 # What remains to do ?
-See [Todo](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/) section.
+See [Todo](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Todo) section.
