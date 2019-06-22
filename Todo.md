@@ -1,4 +1,4 @@
-# TODO list :
+# TODO :
 - Flash the NVidia Jetson with the latest version (CUDA enabled)
 - Compile and install OpenCV on the NVidia Jetson
 - Move all the codebase to the NVidia Jetson
