@@ -11,9 +11,9 @@ See [Hardware Setup](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/
 
 # How can I get more details about specific parts of the project ?
 You can find all the informations on the following links :
-* [Admin Web Interface](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
+* [Admin Web Interface](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Web-Admin-Interface)
 * [Clients](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
-* [Services](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
+* [Services](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Services)
 * [Arduino Codes](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
 * [ROS Architecture](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
 * [Facial Recognition](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
