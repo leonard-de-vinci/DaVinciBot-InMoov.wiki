@@ -1,7 +1,8 @@
 # Concept
-Linux services are used to easyli run all the robot's components, and to possibly start one particular module with one command :\
+Linux services are used to easily run all the robot's components, and to possibly start one particular module with one command :\
 Exemple : ```service inmoov_ros start```
 
+These services are started automatically each time the robot starts
 
 # Services used
 * inmoov_ros : start roscore and the robot's ros launcher
