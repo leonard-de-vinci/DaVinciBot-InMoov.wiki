@@ -2,7 +2,7 @@
 You can find this interface at https://<inmoov_ip>:443.\
 This interface can be used to : 
 * monitor the ROS topics
-* create users for the remote control API
+* add token and users for the remote control API
 * shutdown/reboot the robot
 * enable/disable SSH access
 
