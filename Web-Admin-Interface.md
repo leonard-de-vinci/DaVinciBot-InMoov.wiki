@@ -4,7 +4,10 @@ This interface can be used to :
 * monitor the ROS topics
 * add token and users for the remote control API
 * shutdown/reboot the robot
-* enable/disable SSH access
+* enable/disable SSH access\
+
+
+Code is located at ```internal_modules/admin_web_ui```.
 
 > Default user/password : inmoov_admin/inmoov_admin
 
@@ -16,4 +19,10 @@ This interface can be used to :
 * pymongo (MongoDB interaction)
 * Gunicorn (Python WSGI HTTP Server)
 * Nginx (Reverse proxy + SSL/HTTPS stack)
+
+# Contents
+- InMoov_WebServer.py runs the admin web server
+- ```config``` folder contains config details (database port and host ...)
+- ```static``` folder contains static files used by the web app (Javascript files, pictures ...)
+- ```templates``` folder contains the webapp templates (Flask template engine)
 
