@@ -15,7 +15,7 @@ You can find all the informations on the following links :
 * [Clients](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Clients)
 * [Services](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Services)
 * [Arduino Codes](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/Arduino-Codes)
-* [ROS Architecture](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
+* [ROS Architecture](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/ROS-Architecture)
 * [Facial Recognition](https://github.com/leonard-de-vinci/DaVinciBot-InMoov/wiki/)
 
 # What remains to do ?
